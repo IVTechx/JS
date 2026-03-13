@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <main class="all-content">
+        <h1>Counter and Form Validation</h1>
+        <section class="first-part">
+            <h2>Counter</h2>
+            <p>
+                <span>Current Count: </span>
+                <span class="count-number">0</span>
+            </p>
+            <div>
+                <button type="button" class="btn-increment">Increment</button>
+                <button type="button" class="btn-reset">Reset</button>
+            </div>
+        </section>
+        <hr />
+        <section>
+            <h2>User Form</h2>
+            <form class="js-form">
+                <label for="name">Name: </label>
+                <input type="text" id="name" class="form-input" placeholder="Input at least 3 characters" required />
+                <p class="error-msg"></p>
+                <button type="submit" class="btn-submit">Submit</button>
+            </form>
+            <p class="welcome-msg"></p>
+        </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
